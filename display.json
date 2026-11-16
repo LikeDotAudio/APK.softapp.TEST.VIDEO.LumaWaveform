@@ -1,0 +1,10 @@
+{
+  "name": "Luma Waveform Monitor",
+  "icon": "\ud83d\udcc9",
+  "group": "Test & Measurement",
+  "subGroup": "Video Scopes",
+  "description": "Video luminance (Y') waveform monitor with standard IRE graticule (0-100 IRE) and peak highlight indicators.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.LumaWaveform/index.html",
+  "topic": "APK.audio/Test/LumaWaveform",
+  "autostart": false
+}
