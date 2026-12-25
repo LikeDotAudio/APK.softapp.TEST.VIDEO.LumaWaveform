@@ -1,3 +1,5 @@
 # Delivery: Luma Waveform Monitor
 
-Packaged as standalone repository `APK.softapp.TEST.VIDEO.LumaWaveform` and vendored via git submodule.
+A local repository with the folder name `TEST.VIDEO.LumaWaveform` in `Softapps/TEST/`. No build step: the files are the product.
+
+At the time of writing, this clone has no git remote, and the monorepo's last commit does not record it as a submodule. Nothing from it is published.
